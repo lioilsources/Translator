@@ -1,9 +1,11 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:translator_app/core/platform.dart';
+import 'package:translator_app/core/review_moments.dart';
 import 'package:translator_app/l10n/app_localizations.dart';
 import 'package:translator_app/telemetry/telemetry_dictionary.dart';
 import 'package:translator_app/ui/conversation_view.dart';
@@ -322,6 +324,7 @@ class _LiveConversationScreenState extends State<LiveConversationScreen> {
     if (error != null && error != _shownError) {
       _shownError = error;
       Telemetry.errorShown(telemetryErrorKind(error));
+      reviewNegative(telemetryErrorKind(error));
     }
   }
 
@@ -337,6 +340,9 @@ class _LiveConversationScreenState extends State<LiveConversationScreen> {
     final t = _c.state.transcript;
     if (t.entries.isNotEmpty) await _store.save(t);
     navigator.pop();
+    // A conversation that really translated something; an error in it has
+    // already held the prompt back.
+    if (_translated) reviewSuccess('conversation_done');
   }
 
   @override
@@ -639,6 +645,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   helperText: l.inviteHelp,
                   errorText: _inviteError,
                 ),
+              ),
+            // Opens the store page, never the native review dialog.
+            if (canOpenStorePage)
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.star_outline),
+                title: Text(l.rateApp),
+                onTap: Ol1nLiveOps.review.openStorePage,
               ),
             // Only a build with a statistics key has something to switch.
             if (Telemetry.isConfigured)

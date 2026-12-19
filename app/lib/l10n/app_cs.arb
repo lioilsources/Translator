@@ -82,5 +82,9 @@
   "errorQuota": "Dnešní minuty překladu došly, zítra zase",
   "voiceNeedsInvite": "Vlastní hlas je zatím jen pro testery se zvacím kódem",
   "statsToggle": "Anonymní statistiky používání",
-  "statsToggleHelp": "Pomáhají zjistit, kde appka nefunguje dobře. Nic z toho, co se řekne nebo přeloží, se neposílá."
+  "statsToggleHelp": "Pomáhají zjistit, kde appka nefunguje dobře. Nic z toho, co se řekne nebo přeloží, se neposílá.",
+  "rateApp": "Ohodnotit appku",
+  "@rateApp": {
+    "description": "Settings row that opens the app page in the App Store or Google Play to rate it"
+  }
 }

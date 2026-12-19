@@ -223,4 +223,7 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get statsToggleHelp =>
       'Pomáhají zjistit, kde appka nefunguje dobře. Nic z toho, co se řekne nebo přeloží, se neposílá.';
+
+  @override
+  String get rateApp => 'Ohodnotit appku';
 }

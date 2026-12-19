@@ -227,4 +227,7 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get statsToggleHelp =>
       'Help find where the app falls short. Nothing that is said or translated is sent.';
+
+  @override
+  String get rateApp => 'Rate the app';
 }
