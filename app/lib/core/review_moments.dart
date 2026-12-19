@@ -22,9 +22,8 @@ void reviewHappyMoment(String moment) =>
 void reviewNegative(String reason) =>
     Ol1nLiveOps.review.negativeSignal(reason);
 
-/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`); null
-/// until the app is on the App Store.
-const String? kAppStoreId = null;
+/// The numeric App Store id (`apple_id` in StoreMetrics `apps.yaml`).
+const String? kAppStoreId = '6829365192';
 
 /// Whether "Rate the app" has a store page to open: iOS needs the id.
 bool get canOpenStorePage =>
