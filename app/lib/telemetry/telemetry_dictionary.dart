@@ -1,3 +1,4 @@
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:translator_app/core/platform.dart';
@@ -90,6 +91,11 @@ final appDictionary = TelemetryDictionary(
       end: {'step': const EnumProp(kTranslateSteps)},
     ),
     'translate_ready': {'ms': const IntProp(600000)},
+    // Sent by ol1n_liveops through `Telemetry.track`.
+    ...TelemetryDictionary.liveOps(
+      coreActions: {'conversation_done'},
+      moments: {'conversation_done'},
+    ),
   },
 );
 
@@ -130,8 +136,9 @@ String translateResult({required bool translated, String? lastError}) {
   };
 }
 
-/// The client's few values in the app's existing SharedPreferences.
-class PrefsTelemetryStore implements TelemetryStore {
+/// The client's few values in the app's existing SharedPreferences; also the
+/// [LiveOpsStore] of the review prompt (same shape).
+class PrefsTelemetryStore implements TelemetryStore, LiveOpsStore {
   PrefsTelemetryStore(this._prefs);
   final SharedPreferences _prefs;
 

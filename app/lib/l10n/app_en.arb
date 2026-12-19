@@ -68,5 +68,6 @@
   "errorQuota": "Today's translation minutes are used up, more tomorrow",
   "voiceNeedsInvite": "Your own voice is for testers with an invite code for now",
   "statsToggle": "Anonymous usage statistics",
-  "statsToggleHelp": "Help find where the app falls short. Nothing that is said or translated is sent."
+  "statsToggleHelp": "Help find where the app falls short. Nothing that is said or translated is sent.",
+  "rateApp": "Rate the app"
 }
