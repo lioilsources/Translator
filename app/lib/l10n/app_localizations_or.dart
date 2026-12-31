@@ -217,4 +217,14 @@ class AppLocalizationsOr extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'ନିଜ କଣ୍ଠ ଏବେ କେବଳ ନିମନ୍ତ୍ରଣ କୋଡ୍ ଥିବା ଟେଷ୍ଟରଙ୍କ ପାଇଁ';
+
+  @override
+  String get statsToggle => 'ଅଜ୍ଞାତ ବ୍ୟବହାର ପରିସଂଖ୍ୟାନ';
+
+  @override
+  String get statsToggleHelp =>
+      'ଆପ୍‌ର କେଉଁଠି ତ୍ରୁଟି ଅଛି ତାହା ଜାଣିବାରେ ସାହାଯ୍ୟ କରେ। କୁହାଯାଉଥିବା କିମ୍ବା ଅନୁବାଦିତ କିଛି ପଠାଯାଏ ନାହିଁ।';
+
+  @override
+  String get rateApp => 'ଆପ୍‌କୁ ରେଟ୍ କରନ୍ତୁ';
 }

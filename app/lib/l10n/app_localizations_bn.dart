@@ -217,4 +217,14 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'নিজের কণ্ঠ আপাতত শুধু আমন্ত্রণ কোডধারী টেস্টারদের জন্য';
+
+  @override
+  String get statsToggle => 'বেনামি ব্যবহার পরিসংখ্যান';
+
+  @override
+  String get statsToggleHelp =>
+      'অ্যাপের কোথায় ঘাটতি আছে তা খুঁজে পেতে সাহায্য করে। যা বলা বা অনুবাদ করা হয়, তার কিছুই পাঠানো হয় না।';
+
+  @override
+  String get rateApp => 'অ্যাপটিকে রেট দিন';
 }

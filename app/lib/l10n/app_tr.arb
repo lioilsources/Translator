@@ -66,5 +66,8 @@
   "inviteWrong": "Bu kod geçerli değil",
   "inviteUnavailable": "Kod şu anda doğrulanamıyor, daha sonra deneyin",
   "errorQuota": "Bugünkü çeviri dakikaları bitti, yarın yeniden",
-  "voiceNeedsInvite": "Kendi sesi şimdilik yalnızca davet kodu olan test kullanıcıları için"
+  "voiceNeedsInvite": "Kendi sesi şimdilik yalnızca davet kodu olan test kullanıcıları için",
+  "statsToggle": "Anonim kullanım istatistikleri",
+  "statsToggleHelp": "Uygulamanın nerede yetersiz kaldığını bulmaya yardımcı olur. Söylenen veya çevrilen hiçbir şey gönderilmez.",
+  "rateApp": "Uygulamayı değerlendir"
 }

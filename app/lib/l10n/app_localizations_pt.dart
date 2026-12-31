@@ -220,6 +220,16 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'A voz própria é, por enquanto, só para testadores com código de convite';
+
+  @override
+  String get statsToggle => 'Estatísticas de uso anônimas';
+
+  @override
+  String get statsToggleHelp =>
+      'Ajuda a descobrir onde o app falha. Nada do que é dito ou traduzido é enviado.';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Brazil (`pt_BR`).
@@ -438,6 +448,16 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get voiceNeedsInvite =>
       'A voz própria é, por enquanto, só para testadores com código de convite';
+
+  @override
+  String get statsToggle => 'Estatísticas de uso anônimas';
+
+  @override
+  String get statsToggleHelp =>
+      'Ajuda a descobrir onde o app falha. Nada do que é dito ou traduzido é enviado.';
+
+  @override
+  String get rateApp => 'Avaliar o app';
 }
 
 /// The translations for Portuguese, as used in Portugal (`pt_PT`).
@@ -659,4 +679,14 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   @override
   String get voiceNeedsInvite =>
       'A voz própria é, por agora, só para testadores com código de convite';
+
+  @override
+  String get statsToggle => 'Estatísticas de utilização anónimas';
+
+  @override
+  String get statsToggleHelp =>
+      'Ajuda a descobrir onde a app falha. Nada do que é dito ou traduzido é enviado.';
+
+  @override
+  String get rateApp => 'Avaliar a app';
 }

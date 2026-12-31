@@ -214,4 +214,14 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get voiceNeedsInvite => '내 목소리는 아직 초대 코드가 있는 테스터만 사용할 수 있습니다';
+
+  @override
+  String get statsToggle => '익명 사용 통계';
+
+  @override
+  String get statsToggleHelp =>
+      '앱의 부족한 점을 찾는 데 도움이 돼요. 말하거나 번역한 내용은 전혀 전송되지 않아요.';
+
+  @override
+  String get rateApp => '앱 평가하기';
 }

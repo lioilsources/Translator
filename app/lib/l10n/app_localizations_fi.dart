@@ -219,4 +219,14 @@ class AppLocalizationsFi extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Oma ääni on toistaiseksi vain kutsukoodin saaneille testaajille';
+
+  @override
+  String get statsToggle => 'Anonyymit käyttötilastot';
+
+  @override
+  String get statsToggleHelp =>
+      'Auttaa löytämään sovelluksen puutteet. Mitään sanottua tai käännettyä ei lähetetä.';
+
+  @override
+  String get rateApp => 'Arvioi sovellus';
 }

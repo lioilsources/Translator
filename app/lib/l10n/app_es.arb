@@ -66,5 +66,8 @@
   "inviteWrong": "Este código no es válido",
   "inviteUnavailable": "Ahora no se puede comprobar el código, inténtalo más tarde",
   "errorQuota": "Los minutos de traducción de hoy se han agotado, mañana hay más",
-  "voiceNeedsInvite": "La voz propia es por ahora solo para probadores con código de invitación"
+  "voiceNeedsInvite": "La voz propia es por ahora solo para probadores con código de invitación",
+  "statsToggle": "Estadísticas de uso anónimas",
+  "statsToggleHelp": "Ayuda a descubrir dónde falla la app. No se envía nada de lo que se dice o se traduce.",
+  "rateApp": "Valorar la app"
 }

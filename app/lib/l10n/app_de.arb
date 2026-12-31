@@ -66,5 +66,8 @@
   "inviteWrong": "Dieser Code ist ungültig",
   "inviteUnavailable": "Der Code lässt sich gerade nicht prüfen, versuchen Sie es später",
   "errorQuota": "Die Übersetzungsminuten für heute sind aufgebraucht, morgen gibt es neue",
-  "voiceNeedsInvite": "Die eigene Stimme gibt es vorerst nur für Tester mit Einladungscode"
+  "voiceNeedsInvite": "Die eigene Stimme gibt es vorerst nur für Tester mit Einladungscode",
+  "statsToggle": "Anonyme Nutzungsstatistik",
+  "statsToggleHelp": "Hilft herauszufinden, wo die App Schwächen hat. Nichts Gesprochenes oder Übersetztes wird gesendet.",
+  "rateApp": "App bewerten"
 }

@@ -214,4 +214,13 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get voiceNeedsInvite => '自分の声は今のところ招待コードをお持ちのテスターのみ利用できます';
+
+  @override
+  String get statsToggle => '匿名の利用統計';
+
+  @override
+  String get statsToggleHelp => 'アプリの不十分な点を見つけるのに役立ちます。話した内容や翻訳した内容は一切送信されません。';
+
+  @override
+  String get rateApp => 'アプリを評価する';
 }

@@ -218,4 +218,14 @@ class AppLocalizationsUk extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Власний голос поки доступний лише тестерам із кодом запрошення';
+
+  @override
+  String get statsToggle => 'Анонімна статистика використання';
+
+  @override
+  String get statsToggleHelp =>
+      'Допомагає знайти, де застосунку чогось бракує. Нічого із сказаного чи перекладеного не надсилається.';
+
+  @override
+  String get rateApp => 'Оцінити застосунок';
 }

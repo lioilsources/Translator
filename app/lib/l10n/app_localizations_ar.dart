@@ -216,4 +216,14 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'الصوت الخاص متاح حالياً للمختبِرين برمز دعوة فقط';
+
+  @override
+  String get statsToggle => 'إحصاءات استخدام مجهولة';
+
+  @override
+  String get statsToggleHelp =>
+      'يساعد في معرفة مواطن القصور في التطبيق. لا يُرسَل أي شيء يُقال أو يُترجَم.';
+
+  @override
+  String get rateApp => 'قيّم التطبيق';
 }

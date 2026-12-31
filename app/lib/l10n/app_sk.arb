@@ -66,5 +66,8 @@
   "inviteWrong": "Tento kód neplatí",
   "inviteUnavailable": "Kód teraz nejde overiť, skúste to neskôr",
   "errorQuota": "Dnešné minúty prekladu sa minuli, zajtra zase",
-  "voiceNeedsInvite": "Vlastný hlas je zatiaľ len pre testerov s pozývacím kódom"
+  "voiceNeedsInvite": "Vlastný hlas je zatiaľ len pre testerov s pozývacím kódom",
+  "statsToggle": "Anonymné štatistiky používania",
+  "statsToggleHelp": "Pomáha zistiť, v čom aplikácia zaostáva. Nič z toho, čo sa povie alebo preloží, sa neodosiela.",
+  "rateApp": "Ohodnotiť aplikáciu"
 }

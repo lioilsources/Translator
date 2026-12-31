@@ -219,4 +219,14 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Kendi sesi şimdilik yalnızca davet kodu olan test kullanıcıları için';
+
+  @override
+  String get statsToggle => 'Anonim kullanım istatistikleri';
+
+  @override
+  String get statsToggleHelp =>
+      'Uygulamanın nerede yetersiz kaldığını bulmaya yardımcı olur. Söylenen veya çevrilen hiçbir şey gönderilmez.';
+
+  @override
+  String get rateApp => 'Uygulamayı değerlendir';
 }

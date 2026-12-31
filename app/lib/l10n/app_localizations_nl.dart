@@ -219,4 +219,14 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Een eigen stem is voorlopig alleen voor testers met een uitnodigingscode';
+
+  @override
+  String get statsToggle => 'Anonieme gebruiksstatistieken';
+
+  @override
+  String get statsToggleHelp =>
+      'Helpt te ontdekken waar de app tekortschiet. Niets van wat er gezegd of vertaald wordt, wordt verzonden.';
+
+  @override
+  String get rateApp => 'Beoordeel de app';
 }

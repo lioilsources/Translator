@@ -217,4 +217,14 @@ class AppLocalizationsVi extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Giọng riêng hiện chỉ dành cho người thử nghiệm có mã mời';
+
+  @override
+  String get statsToggle => 'Thống kê sử dụng ẩn danh';
+
+  @override
+  String get statsToggleHelp =>
+      'Giúp tìm ra chỗ ứng dụng còn thiếu sót. Không có nội dung nói hay dịch nào được gửi đi.';
+
+  @override
+  String get rateApp => 'Đánh giá ứng dụng';
 }

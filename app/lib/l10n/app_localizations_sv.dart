@@ -220,4 +220,14 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Egen röst är tills vidare bara för testare med inbjudningskod';
+
+  @override
+  String get statsToggle => 'Anonym användningsstatistik';
+
+  @override
+  String get statsToggleHelp =>
+      'Hjälper till att hitta var appen brister. Inget av det som sägs eller översätts skickas.';
+
+  @override
+  String get rateApp => 'Betygsätt appen';
 }

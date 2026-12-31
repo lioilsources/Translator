@@ -220,4 +220,14 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Własny głos jest na razie tylko dla testerów z kodem zaproszenia';
+
+  @override
+  String get statsToggle => 'Anonimowe statystyki użycia';
+
+  @override
+  String get statsToggleHelp =>
+      'Pomaga znaleźć słabe punkty aplikacji. Nic z tego, co zostanie powiedziane lub przetłumaczone, nie jest wysyłane.';
+
+  @override
+  String get rateApp => 'Oceń aplikację';
 }

@@ -66,5 +66,8 @@
   "inviteWrong": "Denne koden er ikke gyldig",
   "inviteUnavailable": "Koden kan ikke sjekkes akkurat nå, prøv senere",
   "errorQuota": "Dagens oversettelsesminutter er brukt opp, i morgen er det mer",
-  "voiceNeedsInvite": "Egen stemme er foreløpig bare for testere med invitasjonskode"
+  "voiceNeedsInvite": "Egen stemme er foreløpig bare for testere med invitasjonskode",
+  "statsToggle": "Anonym bruksstatistikk",
+  "statsToggleHelp": "Hjelper oss å finne ut hvor appen kommer til kort. Ingenting av det som sies eller oversettes, sendes.",
+  "rateApp": "Vurder appen"
 }

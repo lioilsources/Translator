@@ -66,5 +66,8 @@
   "inviteWrong": "Acest cod nu este valid",
   "inviteUnavailable": "Codul nu poate fi verificat acum, încercați mai târziu",
   "errorQuota": "Minutele de traducere de azi s-au terminat, mâine sunt din nou",
-  "voiceNeedsInvite": "Vocea proprie este deocamdată doar pentru testeri cu cod de invitație"
+  "voiceNeedsInvite": "Vocea proprie este deocamdată doar pentru testeri cu cod de invitație",
+  "statsToggle": "Statistici de utilizare anonime",
+  "statsToggleHelp": "Ajută la descoperirea punctelor slabe ale aplicației. Nimic din ce se spune sau se traduce nu este trimis.",
+  "rateApp": "Evaluează aplicația"
 }

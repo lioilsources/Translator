@@ -66,5 +66,8 @@
   "inviteWrong": "Kod ini tidak sah",
   "inviteUnavailable": "Kod tidak dapat disemak sekarang, cuba lagi nanti",
   "errorQuota": "Minit terjemahan hari ini sudah habis, esok ada lagi",
-  "voiceNeedsInvite": "Suara sendiri buat masa ini hanya untuk penguji yang mempunyai kod jemputan"
+  "voiceNeedsInvite": "Suara sendiri buat masa ini hanya untuk penguji yang mempunyai kod jemputan",
+  "statsToggle": "Statistik penggunaan tanpa nama",
+  "statsToggleHelp": "Membantu mencari kelemahan apl. Tiada apa yang dituturkan atau diterjemahkan dihantar.",
+  "rateApp": "Nilaikan apl"
 }

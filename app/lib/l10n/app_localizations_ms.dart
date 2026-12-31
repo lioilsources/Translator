@@ -221,4 +221,14 @@ class AppLocalizationsMs extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Suara sendiri buat masa ini hanya untuk penguji yang mempunyai kod jemputan';
+
+  @override
+  String get statsToggle => 'Statistik penggunaan tanpa nama';
+
+  @override
+  String get statsToggleHelp =>
+      'Membantu mencari kelemahan apl. Tiada apa yang dituturkan atau diterjemahkan dihantar.';
+
+  @override
+  String get rateApp => 'Nilaikan apl';
 }

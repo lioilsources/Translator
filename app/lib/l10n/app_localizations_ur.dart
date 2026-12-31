@@ -218,4 +218,14 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'اپنی آواز فی الحال صرف دعوتی کوڈ والے ٹیسٹرز کے لیے ہے';
+
+  @override
+  String get statsToggle => 'گمنام استعمال کے اعداد و شمار';
+
+  @override
+  String get statsToggleHelp =>
+      'یہ جاننے میں مدد دیتا ہے کہ ایپ میں کہاں کمی ہے۔ جو کچھ بولا یا ترجمہ کیا جاتا ہے، اس میں سے کچھ نہیں بھیجا جاتا۔';
+
+  @override
+  String get rateApp => 'ایپ کو ریٹ کریں';
 }

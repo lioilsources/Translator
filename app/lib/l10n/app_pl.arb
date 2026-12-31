@@ -66,5 +66,8 @@
   "inviteWrong": "Ten kod jest nieprawidłowy",
   "inviteUnavailable": "Kodu nie można teraz sprawdzić, spróbuj później",
   "errorQuota": "Dzisiejsze minuty tłumaczenia się skończyły, jutro znów będą",
-  "voiceNeedsInvite": "Własny głos jest na razie tylko dla testerów z kodem zaproszenia"
+  "voiceNeedsInvite": "Własny głos jest na razie tylko dla testerów z kodem zaproszenia",
+  "statsToggle": "Anonimowe statystyki użycia",
+  "statsToggleHelp": "Pomaga znaleźć słabe punkty aplikacji. Nic z tego, co zostanie powiedziane lub przetłumaczone, nie jest wysyłane.",
+  "rateApp": "Oceń aplikację"
 }

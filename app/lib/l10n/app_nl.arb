@@ -66,5 +66,8 @@
   "inviteWrong": "Deze code is ongeldig",
   "inviteUnavailable": "De code kan nu niet worden gecontroleerd, probeer het later",
   "errorQuota": "De vertaalminuten van vandaag zijn op, morgen weer",
-  "voiceNeedsInvite": "Een eigen stem is voorlopig alleen voor testers met een uitnodigingscode"
+  "voiceNeedsInvite": "Een eigen stem is voorlopig alleen voor testers met een uitnodigingscode",
+  "statsToggle": "Anonieme gebruiksstatistieken",
+  "statsToggleHelp": "Helpt te ontdekken waar de app tekortschiet. Niets van wat er gezegd of vertaald wordt, wordt verzonden.",
+  "rateApp": "Beoordeel de app"
 }

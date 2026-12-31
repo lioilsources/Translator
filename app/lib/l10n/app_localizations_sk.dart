@@ -217,4 +217,14 @@ class AppLocalizationsSk extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Vlastný hlas je zatiaľ len pre testerov s pozývacím kódom';
+
+  @override
+  String get statsToggle => 'Anonymné štatistiky používania';
+
+  @override
+  String get statsToggleHelp =>
+      'Pomáha zistiť, v čom aplikácia zaostáva. Nič z toho, čo sa povie alebo preloží, sa neodosiela.';
+
+  @override
+  String get rateApp => 'Ohodnotiť aplikáciu';
 }

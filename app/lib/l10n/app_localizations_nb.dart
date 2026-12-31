@@ -219,4 +219,14 @@ class AppLocalizationsNb extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Egen stemme er foreløpig bare for testere med invitasjonskode';
+
+  @override
+  String get statsToggle => 'Anonym bruksstatistikk';
+
+  @override
+  String get statsToggleHelp =>
+      'Hjelper oss å finne ut hvor appen kommer til kort. Ingenting av det som sies eller oversettes, sendes.';
+
+  @override
+  String get rateApp => 'Vurder appen';
 }

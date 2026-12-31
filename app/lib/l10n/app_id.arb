@@ -66,5 +66,8 @@
   "inviteWrong": "Kode ini tidak berlaku",
   "inviteUnavailable": "Kode belum bisa diperiksa sekarang, coba lagi nanti",
   "errorQuota": "Menit terjemahan hari ini habis, besok tersedia lagi",
-  "voiceNeedsInvite": "Suara sendiri untuk sementara hanya untuk penguji dengan kode undangan"
+  "voiceNeedsInvite": "Suara sendiri untuk sementara hanya untuk penguji dengan kode undangan",
+  "statsToggle": "Statistik penggunaan anonim",
+  "statsToggleHelp": "Membantu menemukan kekurangan aplikasi. Tidak ada ucapan atau terjemahan yang dikirim.",
+  "rateApp": "Beri nilai aplikasi"
 }

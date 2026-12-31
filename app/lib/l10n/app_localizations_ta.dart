@@ -223,4 +223,14 @@ class AppLocalizationsTa extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'சொந்தக் குரல் தற்போது அழைப்புக் குறியீடு உள்ள சோதனையாளர்களுக்கு மட்டும்';
+
+  @override
+  String get statsToggle => 'பெயர் குறிப்பிடாத பயன்பாட்டு புள்ளிவிவரங்கள்';
+
+  @override
+  String get statsToggleHelp =>
+      'ஆப்பில் எங்கு குறை உள்ளது என்பதைக் கண்டறிய உதவுகிறது. பேசப்படும் அல்லது மொழிபெயர்க்கப்படும் எதுவும் அனுப்பப்படுவதில்லை.';
+
+  @override
+  String get rateApp => 'ஆப்பை மதிப்பிடுங்கள்';
 }

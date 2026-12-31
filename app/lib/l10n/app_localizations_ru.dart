@@ -219,4 +219,14 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Собственный голос пока доступен только тестерам с кодом приглашения';
+
+  @override
+  String get statsToggle => 'Анонимная статистика использования';
+
+  @override
+  String get statsToggleHelp =>
+      'Помогает понять, где приложению чего-то не хватает. Ничего из сказанного или переведённого не отправляется.';
+
+  @override
+  String get rateApp => 'Оценить приложение';
 }

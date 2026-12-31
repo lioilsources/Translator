@@ -220,4 +220,14 @@ class AppLocalizationsMl extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'സ്വന്തം ശബ്ദം തൽക്കാലം ക്ഷണ കോഡുള്ള ടെസ്റ്റർമാർക്ക് മാത്രം';
+
+  @override
+  String get statsToggle => 'അജ്ഞാത ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ';
+
+  @override
+  String get statsToggleHelp =>
+      'ആപ്പിൽ എവിടെയാണ് കുറവുള്ളതെന്ന് കണ്ടെത്താൻ സഹായിക്കുന്നു. പറയുന്നതോ വിവർത്തനം ചെയ്യുന്നതോ ആയ ഒന്നും അയയ്ക്കില്ല.';
+
+  @override
+  String get rateApp => 'ആപ്പിനെ റേറ്റ് ചെയ്യുക';
 }

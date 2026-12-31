@@ -220,4 +220,14 @@ class AppLocalizationsRo extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Vocea proprie este deocamdată doar pentru testeri cu cod de invitație';
+
+  @override
+  String get statsToggle => 'Statistici de utilizare anonime';
+
+  @override
+  String get statsToggleHelp =>
+      'Ajută la descoperirea punctelor slabe ale aplicației. Nimic din ce se spune sau se traduce nu este trimis.';
+
+  @override
+  String get rateApp => 'Evaluează aplicația';
 }

@@ -119,8 +119,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -128,9 +127,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -585,6 +582,24 @@ abstract class AppLocalizations {
   /// In cs, this message translates to:
   /// **'Vlastní hlas je zatím jen pro testery se zvacím kódem'**
   String get voiceNeedsInvite;
+
+  /// No description provided for @statsToggle.
+  ///
+  /// In cs, this message translates to:
+  /// **'Anonymní statistiky používání'**
+  String get statsToggle;
+
+  /// No description provided for @statsToggleHelp.
+  ///
+  /// In cs, this message translates to:
+  /// **'Pomáhají zjistit, kde appka nefunguje dobře. Nic z toho, co se řekne nebo přeloží, se neposílá.'**
+  String get statsToggleHelp;
+
+  /// Settings row that opens the app page in the App Store or Google Play to rate it
+  ///
+  /// In cs, this message translates to:
+  /// **'Ohodnotit appku'**
+  String get rateApp;
 }
 
 class _AppLocalizationsDelegate

@@ -216,4 +216,14 @@ class AppLocalizationsGu extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'પોતાનો અવાજ હાલ ફક્ત આમંત્રણ કોડ ધરાવતા ટેસ્ટરો માટે છે';
+
+  @override
+  String get statsToggle => 'અનામી ઉપયોગ આંકડા';
+
+  @override
+  String get statsToggleHelp =>
+      'એપમાં ક્યાં ખામી છે તે શોધવામાં મદદ કરે છે. જે બોલાય કે અનુવાદ થાય તેમાંથી કશું મોકલાતું નથી.';
+
+  @override
+  String get rateApp => 'એપને રેટ કરો';
 }

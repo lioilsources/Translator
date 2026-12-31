@@ -214,6 +214,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get voiceNeedsInvite => '自己的声音目前仅限持有邀请码的测试者使用';
+
+  @override
+  String get statsToggle => '匿名使用统计';
+
+  @override
+  String get statsToggleHelp => '帮助找出应用的不足之处。不会发送任何说出或翻译的内容。';
+
+  @override
+  String get rateApp => '为应用评分';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hans`).
@@ -426,6 +435,15 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
 
   @override
   String get voiceNeedsInvite => '自己的声音目前仅限持有邀请码的测试者使用';
+
+  @override
+  String get statsToggle => '匿名使用统计';
+
+  @override
+  String get statsToggleHelp => '帮助找出应用的不足之处。不会发送任何说出或翻译的内容。';
+
+  @override
+  String get rateApp => '为应用评分';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -638,4 +656,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get voiceNeedsInvite => '自己的聲音目前僅限持有邀請碼的測試者使用';
+
+  @override
+  String get statsToggle => '匿名使用統計';
+
+  @override
+  String get statsToggleHelp => '協助找出應用程式的不足之處。不會傳送任何說出或翻譯的內容。';
+
+  @override
+  String get rateApp => '為應用程式評分';
 }

@@ -220,4 +220,14 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Suara sendiri untuk sementara hanya untuk penguji dengan kode undangan';
+
+  @override
+  String get statsToggle => 'Statistik penggunaan anonim';
+
+  @override
+  String get statsToggleHelp =>
+      'Membantu menemukan kekurangan aplikasi. Tidak ada ucapan atau terjemahan yang dikirim.';
+
+  @override
+  String get rateApp => 'Beri nilai aplikasi';
 }

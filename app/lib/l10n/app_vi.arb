@@ -66,5 +66,8 @@
   "inviteWrong": "Mã này không hợp lệ",
   "inviteUnavailable": "Hiện chưa kiểm tra được mã, hãy thử lại sau",
   "errorQuota": "Số phút dịch hôm nay đã hết, mai sẽ có lại",
-  "voiceNeedsInvite": "Giọng riêng hiện chỉ dành cho người thử nghiệm có mã mời"
+  "voiceNeedsInvite": "Giọng riêng hiện chỉ dành cho người thử nghiệm có mã mời",
+  "statsToggle": "Thống kê sử dụng ẩn danh",
+  "statsToggleHelp": "Giúp tìm ra chỗ ứng dụng còn thiếu sót. Không có nội dung nói hay dịch nào được gửi đi.",
+  "rateApp": "Đánh giá ứng dụng"
 }

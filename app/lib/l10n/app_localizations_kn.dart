@@ -218,4 +218,14 @@ class AppLocalizationsKn extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'ಸ್ವಂತ ಧ್ವನಿ ಸದ್ಯ ಆಹ್ವಾನ ಕೋಡ್ ಇರುವ ಪರೀಕ್ಷಕರಿಗೆ ಮಾತ್ರ';
+
+  @override
+  String get statsToggle => 'ಅನಾಮಧೇಯ ಬಳಕೆ ಅಂಕಿಅಂಶಗಳು';
+
+  @override
+  String get statsToggleHelp =>
+      'ಆ್ಯಪ್ ಎಲ್ಲಿ ಕೊರತೆ ಹೊಂದಿದೆ ಎಂದು ಕಂಡುಹಿಡಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಹೇಳಿದ ಅಥವಾ ಅನುವಾದಿಸಿದ ಯಾವುದನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.';
+
+  @override
+  String get rateApp => 'ಆ್ಯಪ್‌ಗೆ ರೇಟ್ ಮಾಡಿ';
 }

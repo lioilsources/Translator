@@ -222,4 +222,14 @@ class AppLocalizationsCa extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'La veu pròpia és només per a provadors amb codi d\'invitació';
+
+  @override
+  String get statsToggle => 'Estadístiques d\'ús anònimes';
+
+  @override
+  String get statsToggleHelp =>
+      'Ajuda a descobrir on falla l\'app. No s\'envia res del que es diu ni es tradueix.';
+
+  @override
+  String get rateApp => 'Valora l\'app';
 }

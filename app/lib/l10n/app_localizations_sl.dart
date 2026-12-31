@@ -219,4 +219,14 @@ class AppLocalizationsSl extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Lasten glas je zaenkrat samo za preizkuševalce s kodo povabila';
+
+  @override
+  String get statsToggle => 'Anonimna statistika uporabe';
+
+  @override
+  String get statsToggleHelp =>
+      'Pomaga odkriti, kje aplikaciji kaj manjka. Nič od izrečenega ali prevedenega se ne pošilja.';
+
+  @override
+  String get rateApp => 'Oceni aplikacijo';
 }

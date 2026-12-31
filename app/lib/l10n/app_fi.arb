@@ -66,5 +66,8 @@
   "inviteWrong": "Tämä koodi ei kelpaa",
   "inviteUnavailable": "Koodia ei voi nyt tarkistaa, yritä myöhemmin",
   "errorQuota": "Tämän päivän käännösminuutit on käytetty, huomenna taas",
-  "voiceNeedsInvite": "Oma ääni on toistaiseksi vain kutsukoodin saaneille testaajille"
+  "voiceNeedsInvite": "Oma ääni on toistaiseksi vain kutsukoodin saaneille testaajille",
+  "statsToggle": "Anonyymit käyttötilastot",
+  "statsToggleHelp": "Auttaa löytämään sovelluksen puutteet. Mitään sanottua tai käännettyä ei lähetetä.",
+  "rateApp": "Arvioi sovellus"
 }

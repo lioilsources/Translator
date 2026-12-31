@@ -66,5 +66,8 @@
   "inviteWrong": "Den här koden gäller inte",
   "inviteUnavailable": "Koden kan inte kontrolleras just nu, försök senare",
   "errorQuota": "Dagens översättningsminuter är slut, imorgon finns det fler",
-  "voiceNeedsInvite": "Egen röst är tills vidare bara för testare med inbjudningskod"
+  "voiceNeedsInvite": "Egen röst är tills vidare bara för testare med inbjudningskod",
+  "statsToggle": "Anonym användningsstatistik",
+  "statsToggleHelp": "Hjälper till att hitta var appen brister. Inget av det som sägs eller översätts skickas.",
+  "rateApp": "Betygsätt appen"
 }

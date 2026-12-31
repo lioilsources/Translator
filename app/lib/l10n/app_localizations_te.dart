@@ -218,4 +218,14 @@ class AppLocalizationsTe extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'సొంత స్వరం ప్రస్తుతం ఆహ్వాన కోడ్ ఉన్న టెస్టర్లకు మాత్రమే';
+
+  @override
+  String get statsToggle => 'అనామక వినియోగ గణాంకాలు';
+
+  @override
+  String get statsToggleHelp =>
+      'యాప్‌లో ఎక్కడ లోపాలున్నాయో కనుగొనడానికి సహాయపడుతుంది. మాట్లాడినది లేదా అనువదించినది ఏదీ పంపబడదు.';
+
+  @override
+  String get rateApp => 'యాప్‌కు రేటింగ్ ఇవ్వండి';
 }

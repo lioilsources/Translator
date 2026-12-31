@@ -219,4 +219,14 @@ class AppLocalizationsHr extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Vlastiti glas za sada je samo za testere s pozivnim kodom';
+
+  @override
+  String get statsToggle => 'Anonimna statistika korištenja';
+
+  @override
+  String get statsToggleHelp =>
+      'Pomaže pronaći gdje aplikacija zaostaje. Ništa što se kaže ili prevede ne šalje se.';
+
+  @override
+  String get rateApp => 'Ocijeni aplikaciju';
 }

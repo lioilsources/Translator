@@ -218,4 +218,14 @@ class AppLocalizationsPa extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'ਆਪਣੀ ਆਵਾਜ਼ ਫ਼ਿਲਹਾਲ ਸਿਰਫ਼ ਸੱਦਾ ਕੋਡ ਵਾਲੇ ਟੈਸਟਰਾਂ ਲਈ ਹੈ';
+
+  @override
+  String get statsToggle => 'ਗੁਮਨਾਮ ਵਰਤੋਂ ਅੰਕੜੇ';
+
+  @override
+  String get statsToggleHelp =>
+      'ਇਹ ਪਤਾ ਲਗਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ ਕਿ ਐਪ ਕਿੱਥੇ ਕਮਜ਼ੋਰ ਹੈ। ਜੋ ਕੁਝ ਬੋਲਿਆ ਜਾਂ ਅਨੁਵਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਉਹ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।';
+
+  @override
+  String get rateApp => 'ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ';
 }

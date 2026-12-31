@@ -216,4 +216,14 @@ class AppLocalizationsMr extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'स्वतःचा आवाज सध्या फक्त आमंत्रण कोड असलेल्या टेस्टरसाठी आहे';
+
+  @override
+  String get statsToggle => 'अनामिक वापर आकडेवारी';
+
+  @override
+  String get statsToggleHelp =>
+      'अ‍ॅपमध्ये कुठे कमतरता आहे हे शोधण्यास मदत करते. बोललेले किंवा भाषांतर केलेले काहीही पाठवले जात नाही.';
+
+  @override
+  String get rateApp => 'अ‍ॅपला रेट करा';
 }

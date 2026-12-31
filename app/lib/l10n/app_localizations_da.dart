@@ -218,4 +218,14 @@ class AppLocalizationsDa extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Egen stemme er indtil videre kun til testere med invitationskode';
+
+  @override
+  String get statsToggle => 'Anonym brugsstatistik';
+
+  @override
+  String get statsToggleHelp =>
+      'Hjælper med at finde ud af, hvor appen kommer til kort. Intet af det, der siges eller oversættes, sendes.';
+
+  @override
+  String get rateApp => 'Bedøm appen';
 }

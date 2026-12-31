@@ -66,5 +66,8 @@
   "inviteWrong": "Aquest codi no és vàlid",
   "inviteUnavailable": "Ara no es pot verificar el codi, prova-ho més tard",
   "errorQuota": "Els minuts de traducció d'avui s'han acabat, demà tornen",
-  "voiceNeedsInvite": "La veu pròpia és només per a provadors amb codi d'invitació"
+  "voiceNeedsInvite": "La veu pròpia és només per a provadors amb codi d'invitació",
+  "statsToggle": "Estadístiques d'ús anònimes",
+  "statsToggleHelp": "Ajuda a descobrir on falla l'app. No s'envia res del que es diu ni es tradueix.",
+  "rateApp": "Valora l'app"
 }

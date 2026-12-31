@@ -218,4 +218,14 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'A saját hang egyelőre csak meghívókóddal rendelkező tesztelőknek érhető el';
+
+  @override
+  String get statsToggle => 'Névtelen használati statisztika';
+
+  @override
+  String get statsToggleHelp =>
+      'Segít kideríteni, hol hiányos az alkalmazás. A kimondott vagy lefordított szövegből semmi sem kerül elküldésre.';
+
+  @override
+  String get rateApp => 'Az alkalmazás értékelése';
 }

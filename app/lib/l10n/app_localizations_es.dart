@@ -221,4 +221,14 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'La voz propia es por ahora solo para probadores con código de invitación';
+
+  @override
+  String get statsToggle => 'Estadísticas de uso anónimas';
+
+  @override
+  String get statsToggleHelp =>
+      'Ayuda a descubrir dónde falla la app. No se envía nada de lo que se dice o se traduce.';
+
+  @override
+  String get rateApp => 'Valorar la app';
 }

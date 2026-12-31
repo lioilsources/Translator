@@ -216,4 +216,14 @@ class AppLocalizationsTh extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'เสียงของตัวเองยังใช้ได้เฉพาะผู้ทดสอบที่มีรหัสเชิญ';
+
+  @override
+  String get statsToggle => 'สถิติการใช้งานแบบไม่ระบุตัวตน';
+
+  @override
+  String get statsToggleHelp =>
+      'ช่วยค้นหาจุดที่แอปยังด้อยอยู่ ไม่มีสิ่งที่พูดหรือแปลถูกส่งออกไป';
+
+  @override
+  String get rateApp => 'ให้คะแนนแอป';
 }

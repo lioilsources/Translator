@@ -214,4 +214,14 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get voiceNeedsInvite => 'קול משלך זמין כרגע רק לבודקים עם קוד הזמנה';
+
+  @override
+  String get statsToggle => 'סטטיסטיקות שימוש אנונימיות';
+
+  @override
+  String get statsToggleHelp =>
+      'עוזר לגלות היכן האפליקציה לוקה בחסר. דבר ממה שנאמר או מתורגם אינו נשלח.';
+
+  @override
+  String get rateApp => 'דירוג האפליקציה';
 }

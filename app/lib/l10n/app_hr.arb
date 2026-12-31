@@ -66,5 +66,8 @@
   "inviteWrong": "Ovaj kod ne vrijedi",
   "inviteUnavailable": "Kod se trenutno ne može provjeriti, pokušajte kasnije",
   "errorQuota": "Današnje minute prevođenja su potrošene, sutra opet",
-  "voiceNeedsInvite": "Vlastiti glas za sada je samo za testere s pozivnim kodom"
+  "voiceNeedsInvite": "Vlastiti glas za sada je samo za testere s pozivnim kodom",
+  "statsToggle": "Anonimna statistika korištenja",
+  "statsToggleHelp": "Pomaže pronaći gdje aplikacija zaostaje. Ništa što se kaže ili prevede ne šalje se.",
+  "rateApp": "Ocijeni aplikaciju"
 }

@@ -219,4 +219,14 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'अपनी आवाज़ फ़िलहाल सिर्फ़ आमंत्रण कोड वाले टेस्टरों के लिए है';
+
+  @override
+  String get statsToggle => 'गुमनाम उपयोग आँकड़े';
+
+  @override
+  String get statsToggleHelp =>
+      'यह पता लगाने में मदद करता है कि ऐप कहाँ कमज़ोर है। जो कुछ बोला या अनुवाद किया जाता है, उसमें से कुछ भी नहीं भेजा जाता।';
+
+  @override
+  String get rateApp => 'ऐप को रेट करें';
 }

@@ -224,4 +224,14 @@ class AppLocalizationsEl extends AppLocalizations {
   @override
   String get voiceNeedsInvite =>
       'Η δική σας φωνή είναι προς το παρόν μόνο για δοκιμαστές με κωδικό πρόσκλησης';
+
+  @override
+  String get statsToggle => 'Ανώνυμα στατιστικά χρήσης';
+
+  @override
+  String get statsToggleHelp =>
+      'Βοηθά να βρούμε πού υστερεί η εφαρμογή. Τίποτα από όσα λέγονται ή μεταφράζονται δεν αποστέλλεται.';
+
+  @override
+  String get rateApp => 'Αξιολόγηση της εφαρμογής';
 }

@@ -66,5 +66,8 @@
   "inviteWrong": "此邀請碼無效",
   "inviteUnavailable": "暫時無法驗證邀請碼，請稍後再試",
   "errorQuota": "今天的翻譯分鐘數已用完，明天再來",
-  "voiceNeedsInvite": "自己的聲音目前僅限持有邀請碼的測試者使用"
+  "voiceNeedsInvite": "自己的聲音目前僅限持有邀請碼的測試者使用",
+  "statsToggle": "匿名使用統計",
+  "statsToggleHelp": "協助找出應用程式的不足之處。不會傳送任何說出或翻譯的內容。",
+  "rateApp": "為應用程式評分"
 }
