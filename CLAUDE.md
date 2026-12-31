@@ -1,11 +1,11 @@
 # Translator
 
 ## Účel
-Telefon na stole mezi dvěma lidmi: pozná mluvčího, přeloží a nahlas řekne druhému. Plán: `Prompts/00-TLUMOCNIK_PLAN.md`. Název appky není rozhodnutý, kód na něm nezávisí.
+Telefon na stole mezi dvěma lidmi: pozná mluvčího, přeloží a nahlas řekne druhému. Původní plán fází byl v `Prompts/` (je v `.gitignore`, v repu není); skutečný stav a odchylky jsou v README. Název appky není rozhodnutý, kód na něm nezávisí.
 
 ## Build a test
 ```
-make test
+make test      # server (go vet, go test -race), translator_core (dart), app (flutter analyze, flutter test)
 cd workers/asr && ASR_BACKEND=fake pytest
 ```
 
@@ -29,4 +29,4 @@ cd workers/asr && ASR_BACKEND=fake pytest
 Odchylka od plánu: viz „Odchylky od plánu“ v README.
 
 ## Kam dál
-README, `docs/`, `Prompts/`.
+README (struktura, provoz na SPARKu, odchylky od plánu, naměřené latence), `docs/protocol.md`, `docs/telemetry.md`.
